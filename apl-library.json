@@ -3,7 +3,7 @@
  "package": "cli_helpers",
  "version": "1.0.0",
  "title": "مكتبة cli_helpers للغة APL",
- "description": "مكتبة cli_helpers للغة APL. كلمات عربية للغة APL تلف حزمة cli_helpers.",
+ "description": "أدوات مساعدة لتطبيقات الطرفية بأسماء عربية: قراءة الإعدادات وملفاتها الإضافية.",
  "entry": "cli_helpers_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
